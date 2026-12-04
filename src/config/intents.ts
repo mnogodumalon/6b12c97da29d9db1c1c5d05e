@@ -20,6 +20,7 @@
 import type { ComponentType } from 'react';
 
 // <custom:intent-imports>
+import { IconTool, IconTools, IconBike } from '@tabler/icons-react';
 // </custom:intent-imports>
 
 export interface IntentLink {
@@ -42,6 +43,9 @@ export interface IntentLink {
 
 export const INTENTS: IntentLink[] = [
   // <custom:intents>
+  { path: '/intents/auftrag-annehmen', label: { de: 'Auftrag annehmen', en: 'Accept repair order' }, icon: IconTool, description: 'Kunde und Fahrrad erfassen oder wählen und den Reparaturauftrag anlegen.' },
+  { path: '/intents/auftrag-bearbeiten', label: { de: 'Auftrag bearbeiten', en: 'Work on order' }, icon: IconTools, description: 'Offenen Auftrag auf In Arbeit oder Fertig setzen und Endpreis festhalten.' },
+  { path: '/intents/fahrrad-uebergeben', label: { de: 'Fahrrad übergeben', en: 'Hand over bicycle' }, icon: IconBike, description: 'Fertiges Fahrrad übergeben, Endpreis bestätigen und Auftrag auf Abgeholt setzen.' },
   // </custom:intents>
 ];
 
@@ -52,7 +56,7 @@ export const INTENTS: IntentLink[] = [
  * purpose — a scaffold update resets it to false (self-healing if Phase 2
  * never ran).
  */
-export const INTENTS_PENDING = true;
+export const INTENTS_PENDING = false;
 
 /**
  * When the Phase-1 bundle was deployed (ISO, set by the service together with
