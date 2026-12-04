@@ -1,0 +1,23 @@
+{
+  "pages": {
+    "en": {
+      "Abgeholt": "Picked up",
+      "Alles abgeholt — die Werkstatt ist frei.": "Everything picked up — the workshop is clear.",
+      "Angenommen": "Received",
+      "Auftrag annehmen": "Accept order",
+      "Fertig": "Done",
+      "Fertig – wartet auf Abholung": "Done – awaiting pickup",
+      "Gerade in der Werkstatt: {0}.": "Currently in the workshop: {0}.",
+      "Hier ist gerade nichts.": "Nothing here right now.",
+      "In Arbeit": "In progress",
+      "Keine offenen Aufträge.": "No open orders.",
+      "Neu angenommen": "Newly received",
+      "Offene Aufträge – älteste zuerst": "Open orders – oldest first",
+      "Starten": "Start",
+      "seit": "since",
+      "{0} können ihr Rad abholen.": "{0} can pick up their bike.",
+      "Übergeben": "Hand over"
+    }
+  },
+  "v": 1
+}

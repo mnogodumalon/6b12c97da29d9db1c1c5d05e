@@ -1,0 +1,25 @@
+{
+  "entities": {
+    "Kunden": {
+      "placeholders_set": 3,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten ohne numerische Felder, daher keine Formeln."
+    },
+    "Fahrräder": {
+      "placeholders_set": 4,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten ohne numerische Felder, daher keine Formeln oder Standardwerte."
+    },
+    "Reparaturaufträge": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "annahmedatum",
+        "status"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formel, da Kostenvoranschlag und Endpreis unabhängige Eingaben sind und kein Preis über eine Verknüpfung erreichbar ist."
+    }
+  }
+}

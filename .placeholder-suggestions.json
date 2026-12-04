@@ -1,0 +1,20 @@
+{
+  "KundenDialog.tsx": {
+    "vorname": "z. B. Anna",
+    "nachname": "z. B. Müller",
+    "email": "z. B. anna.mueller@beispiel.de"
+  },
+  "FahrraederDialog.tsx": {
+    "marke": "z. B. Cube, Canyon",
+    "typ": "z. B. Trekkingrad",
+    "rahmennummer": "z. B. WTU123456789",
+    "besitzer": "Welcher Kunde?"
+  },
+  "ReparaturauftraegeDialog.tsx": {
+    "fahrrad": "Welches Fahrrad?",
+    "problembeschreibung": "Was ist defekt?",
+    "annahmedatum": "Wann wurde es angenommen?",
+    "kostenvoranschlag": "z. B. 120",
+    "endpreis": "z. B. 135"
+  }
+}
